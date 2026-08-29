@@ -1,0 +1,6 @@
+{
+  "name": "SV5T AI",
+  "description": "AI-Powered Sinh viên 5 tốt Eligibility & Evidence Intelligence Platform (An Giang University 2026–2028)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
